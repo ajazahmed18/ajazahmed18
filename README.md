@@ -1,7 +1,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Ajaz%20Ahmed&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=55&desc=Full%20Stack%20Developer%20%F0%9F%9A%80%20AI%20Builder%20%F0%9F%A4%96%20CSE%20%40%20VNR%20VJIET&descSize=15&descAlignY=75&descColor=a78bfa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Ajaz%20Ahmed&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%F0%9F%9A%80%20%7C%20AI%20Builder%20%F0%9F%A4%96&descSize=18&descAlignY=60&descColor=a78bfa" />
+
+</div>
+
 
 <br/>
 
