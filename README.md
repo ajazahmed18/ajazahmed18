@@ -1,29 +1,32 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Ajaz%20Ahmed&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%F0%9F%9A%80%20%7C%20AI%20Builder%20%F0%9F%A4%96&descSize=18&descAlignY=60&descColor=a78bfa](https://capsule-render.vercel.app/api?type=waving\&color=0:0f0c29,50:302b63,100:24243e\&height=220\&section=header\&text=Ajaz%20Ahmed\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%F0%9F%9A%80%20%7C%20AI%20Builder%20%F0%9F%A4%96\&descSize=18\&descAlignY=60\&descColor=a78bfa)" />
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Applications;Learning+DSA+with+Java;Building+AI+Powered+Projects;React+%7C+Node.js+%7C+MongoDB;Open+to+Internships+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=3000\&pause=800\&color=A78BFA\&center=true\&vCenter=true\&width=600\&lines=Building+Full+Stack+Applications;Learning+DSA+with+Java;Building+AI+Powered+Projects;React+%7C+Node.js+%7C+MongoDB;Open+to+Internships+%F0%9F%9A%80)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Ajaz%20Ahmed&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%F0%9F%9A%80%20%7C%20AI%20Builder%20%F0%9F%A4%96&descSize=18&descAlignY=60&descColor=a78bfa" />
 
-\<br/>
+<br/>
 
-\<a href="[https://ajazmd.me](https://ajazmd.me)">
-\<img src="[https://img.shields.io/badge/Portfolio-ajazmd.me-7c3aed?style=for-the-badge&logo=About.me&logoColor=white](https://img.shields.io/badge/Portfolio-ajazmd.me-7c3aed?style=for-the-badge\&logo=About.me\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/mohammad-ajaz-ahmed-341901378/](https://www.linkedin.com/in/mohammad-ajaz-ahmed-341901378/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="[https://github.com/ajazahmed18](https://github.com/ajazahmed18)">
-\<img src="[https://img.shields.io/badge/GitHub-ajazahmed18-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-ajazahmed18-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://leetcode.com/u/ajazahmed18/](https://leetcode.com/u/ajazahmed18/)">
-\<img src="[https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Applications;Learning+DSA+with+Java;Building+AI+Powered+Projects;React+%7C+Node.js+%7C+MongoDB;Open+to+Internships+%F0%9F%9A%80" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=ajazahmed18&style=flat-square&label=Profile%20Views&color=7c3aed](https://komarev.com/ghpvc/?username=ajazahmed18\&style=flat-square\&label=Profile%20Views\&color=7c3aed)" />
+<a href="https://ajazmd.me">
+<img src="https://img.shields.io/badge/Portfolio-AJAZMD.ME-7c3aed?style=for-the-badge&logo=About.me&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/mohammad-ajaz-ahmed-341901378/">
+<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/ajazahmed18">
+<img src="https://img.shields.io/badge/GitHub-AJAZAHMED18-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/ajazahmed18/">
+<img src="https://img.shields.io/badge/LeetCode-AJAZAHMED18-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
 
-\</div>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ajazahmed18&style=flat-square&label=Profile%20Views&color=7c3aed" />
+
+</div>
 
 ---
 
@@ -56,13 +59,13 @@ const ajaz = {
 ## ◈ What I'm Currently Doing
 
 - 💻 Building full-stack web applications
-- ⚛️ Improving React.js skills
+- ⚛️ Improving React.js
 - 🟢 Working with Node.js and Express.js
-- 🍃 Developing applications using MongoDB and Mongoose
+- 🍃 Working with MongoDB and Mongoose
 - 🔐 Implementing JWT Authentication and REST APIs
 - 🧠 Practicing DSA using Java
 - 🏆 Solving problems on LeetCode
-- 🚀 Building practical projects
+- 🚀 Building practical applications
 
 ---
 
@@ -86,9 +89,16 @@ A real-time file-sharing application designed to transfer files between users us
 
 **Tech Stack**
 
-\<p> \<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)" /> \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=flat-square\&logo=socketdotio\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white](https://img.shields.io/badge/WebRTC-333333?style=flat-square\&logo=webrtc\&logoColor=white)" /> \</p>
+<p align="left">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" />
+</p>
 
-**Repository:** [TransferX](https://github.com/ajazahmed18/Transfer-X)
+**Repository:** [TransferX – GitHub](https://github.com/ajazahmed18/Transfer-X)
 
 ---
 
@@ -96,27 +106,27 @@ A real-time file-sharing application designed to transfer files between users us
 
 ### Frontend
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,vite](https://skillicons.dev/icons?i=html,css,js,react,vite)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite" />
+</p>
 
 ### Backend & Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,java,python,c](https://skillicons.dev/icons?i=nodejs,express,java,python,c)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,java,python,c" />
+</p>
 
 ### Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
 
 ### Tools & Technologies
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm](https://skillicons.dev/icons?i=git,github,vscode,postman,npm)" />
-\</p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
+</p>
 
 ---
 
@@ -139,53 +149,53 @@ Currently practicing **Data Structures and Algorithms using Java**.
 
 ### LeetCode Profile
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://leetcode.com/u/ajazahmed18/](https://leetcode.com/u/ajazahmed18/)">
-\<img src="[https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-\</a>
+<a href="https://leetcode.com/u/ajazahmed18/">
+<img src="https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://leetcard.jacoblin.cool/ajazahmed18?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/ajazahmed18?theme=dark\&font=Baloo\&ext=heatmap)" />
+<img src="https://leetcard.jacoblin.cool/ajazahmed18?theme=dark&font=Baloo&ext=heatmap" />
 
-\</div>
+</div>
 
 ---
 
 ## ◈ GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=ajazahmed18&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ajazahmed18\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ajazahmed18&show_icons=true&theme=tokyonight&hide_border=true" />
 
-\<img width="48%" src="[https://github-readme-streak-stats.herokuapp.com/?user=ajazahmed18&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ajazahmed18\&theme=tokyonight\&hide_border=true)" />
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=ajazahmed18&theme=tokyonight&hide_border=true" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ajazahmed18&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ajazahmed18\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajazahmed18&layout=compact&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## ◈ GitHub Contribution Graph
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=ajazahmed18&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ajazahmed18\&theme=tokyo-night\&hide_border=true)" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ajazahmed18&theme=tokyo-night&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## ◈ GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=ajazahmed18&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5](https://github-profile-trophy.vercel.app/?username=ajazahmed18\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=5)" />
+<img src="https://github-profile-trophy.vercel.app/?username=ajazahmed18&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5" />
 
-\</div>
+</div>
 
 ---
 
@@ -207,36 +217,36 @@ Currently practicing **Data Structures and Algorithms using Java**.
 
 ## ◈ Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/ajazahmed18](https://github.com/ajazahmed18)">
-\<img src="[https://img.shields.io/badge/GitHub-ajazahmed18-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-ajazahmed18-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/ajazahmed18">
+<img src="https://img.shields.io/badge/GitHub-ajazahmed18-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://www.linkedin.com/in/mohammad-ajaz-ahmed-341901378/](https://www.linkedin.com/in/mohammad-ajaz-ahmed-341901378/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Mohammad%20Ajaz%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Mohammad%20Ajaz%20Ahmed-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+<a href="https://www.linkedin.com/in/mohammad-ajaz-ahmed-341901378/">
+<img src="https://img.shields.io/badge/LinkedIn-Mohammad%20Ajaz%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\<a href="[https://ajazmd.me](https://ajazmd.me)">
-\<img src="[https://img.shields.io/badge/Portfolio-ajazmd.me-7c3aed?style=for-the-badge&logo=About.me&logoColor=white](https://img.shields.io/badge/Portfolio-ajazmd.me-7c3aed?style=for-the-badge\&logo=About.me\&logoColor=white)" />
-\</a>
+<a href="https://ajazmd.me">
+<img src="https://img.shields.io/badge/Portfolio-ajazmd.me-7c3aed?style=for-the-badge&logo=About.me&logoColor=white" />
+</a>
 
-\<a href="[https://leetcode.com/u/ajazahmed18/](https://leetcode.com/u/ajazahmed18/)">
-\<img src="[https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-\</a>
+<a href="https://leetcode.com/u/ajazahmed18/">
+<img src="https://img.shields.io/badge/LeetCode-ajazahmed18-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=%E2%AD%90+Star+my+repos+if+you+find+them+useful!;%F0%9F%A4%9D+Always+open+to+collaborate;%F0%9F%9A%80+Let](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=450\&lines=%E2%AD%90+Star+my+repos+if+you+find+them+useful!;%F0%9F%A4%9D+Always+open+to+collaborate;%F0%9F%9A%80+Let)'s+build+something+great!" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=%E2%AD%90+Star+my+repos+if+you+find+them+useful!;%F0%9F%A4%9D+Always+open+to+collaborate;%F0%9F%9A%80+Let's+build+something+great!" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:24243e,50:302b63,100:0f0c29\&height=120\&section=footer)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
 
 **⭐ Thanks for visiting my profile! ⭐**
 
-\</div>
+</div>
